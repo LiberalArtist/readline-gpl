@@ -6,3 +6,5 @@
 (define version "1.0")
 (define pkg-authors '(leif))
 (define copy-shared-files '("private/readline-lib.rkt"))
+(define license
+  '(GPL-3.0-or-later))
